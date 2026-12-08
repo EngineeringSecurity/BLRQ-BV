@@ -12,7 +12,7 @@ python BERT.py \
   --input-dir "${TEXT_DIR}" \
   --output-dir ./bert_twitter16txt_npy
 
-# 2. Generate 1024-dimensional BiLSTM sequence features
+# 2. Generate BiLSTM sequence features
 python BiLSTM.py \
   --data-dir "${TEXT_DIR}" \
   --output-dir ./bilstm_twitter16 \
